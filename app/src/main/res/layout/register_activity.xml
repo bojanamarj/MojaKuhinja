@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="40dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/logofood"
+        android:layout_marginBottom="20dp"
+        android:contentDescription="Logo Moja Kuhinja" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registracija"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#5D4037"
+        android:layout_marginBottom="30dp"/>
+
+    <EditText
+        android:id="@+id/regUsernameInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Izaberi korisničko ime"
+        android:background="@drawable/rounded_edittext"
+        android:paddingStart="15dp"
+        android:layout_marginBottom="15dp"
+        android:textColorHint="#8E8E8E"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/regPasswordInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Izaberi lozinku"
+        android:inputType="textPassword"
+        android:background="@drawable/rounded_edittext"
+        android:paddingStart="15dp"
+        android:layout_marginBottom="30dp"
+        android:textColorHint="#8E8E8E"
+        android:textSize="16sp"/>
+
+    <android.widget.Button
+        android:id="@+id/btnRegisterFinal"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Potvrdi registraciju"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/rounded_button"
+        android:textColor="#000000"/>
+    <TextView
+        android:id="@+id/btnBackToLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nazad na prijavu"
+        android:textColor="#5D4037"
+        android:textSize="16sp"
+        android:layout_marginTop="20dp"
+        android:padding="10dp" />
+
+</LinearLayout>

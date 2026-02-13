@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="25dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvDialogHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Novi Recept"
+        android:textColor="#5D4037"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etRecipeTitle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Naziv jela (npr. Pasta)"
+        android:background="@drawable/rounded_edittext"
+        android:paddingStart="15dp"
+        android:layout_marginBottom="12dp"
+        android:textColorHint="#8E8E8E"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etRecipeIngredients"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Sastojci i priprema..."
+        android:background="@drawable/rounded_edittext"
+        android:padding="15dp"
+        android:layout_marginBottom="12dp"
+        android:minLines="4"
+        android:gravity="top"
+        android:textColorHint="#8E8E8E"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etRecipeImageUrl"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Link slike (opciono)"
+        android:background="@drawable/rounded_edittext"
+        android:paddingStart="15dp"
+        android:inputType="textUri"
+        android:textColorHint="#8E8E8E"
+        android:textSize="16sp" />
+
+    <android.widget.Button
+        android:id="@+id/btnSaveRecipe"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Sačuvaj u bazu"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/rounded_button"
+        android:textColor="#000000"/>
+
+</LinearLayout>
